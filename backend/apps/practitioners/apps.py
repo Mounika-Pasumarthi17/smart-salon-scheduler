@@ -1,0 +1,11 @@
+# from django.apps import AppConfig
+
+
+# class PractitionersConfig(AppConfig):
+#     name = 'practitioners'
+
+from django.apps import AppConfig
+
+class PractitionersConfig(AppConfig):
+    default_auto_field = 'django.db.models.BigAutoField'
+    name = 'apps.practitioners'
