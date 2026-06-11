@@ -37,3 +37,9 @@ npm run dev
 
 ## Environment Variables
 See `backend/.env.example` and `frontend/.env.example`
+
+## Assumptions 
+ Users must register before booking appointments.
+ Payment processing is handled through Stripe.
+ Email notifications are sent for booking confirmations and cancellations.
+
