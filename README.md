@@ -3,7 +3,8 @@
 AI-powered salon booking system with real-time slot management.
 
 ## Tech Stack
-- **Backend**: Python, Django, Django REST Framework, PostgreSQL, Celery, Redis
+- **Backend**: Python, Django, Django REST Framework, Celery, Redis
+- **Database**: PostgreSQL
 - **Frontend**: React, Vite, Tailwind CSS
 - **Payments**: Stripe (test mode)
 - **Email**: Resend API
